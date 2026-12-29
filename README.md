@@ -1,8 +1,8 @@
-<h1 align="center">Heyy wasupp? I'm <code>&lt;/Jhosep_Cabrera&gt;🤙</code></h1>
+<h1 align="center">Hola, soy Jhosep Apaza Cabrera 👋</h1>
 
-<h3 align="center">
-Estudiante de Ingeniería de Sistemas apasionado por el desarrollo de software, las aplicaciones web y las aplicaciones móviles.
-</h3>
+<h3 align="center">Full Stack Developer | Ingeniería de Sistemas</h3>
+
+<p align="center">Desarrollo de aplicaciones web, móviles y sistemas de gestión empresarial.</p>
 
 ---
 
